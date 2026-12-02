@@ -8,3 +8,8 @@
 #
 ## How to use it?
 #- Browse sections to find the command you need and copy it into the terminal
+
+## Git Best Practices
+* Commit early with descriptive messages
+* Always pull changes from main
+* Keep each branch focused on a single feature
