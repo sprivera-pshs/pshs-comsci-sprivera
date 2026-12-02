@@ -8,4 +8,3 @@
 #
 ## How to use it?
 #- Browse sections to find the command you need and copy it into the terminal
-# Useful Learning Guides
