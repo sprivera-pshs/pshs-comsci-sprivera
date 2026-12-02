@@ -8,8 +8,3 @@
 #
 ## How to use it?
 #- Browse sections to find the command you need and copy it into the terminal
-
-## Helpful Learning Resources
-* [Git Official Documentation](https://git-scm.com)
-* [GitHub Skills Interactive Courses](https://github.com)
-* [Visualizing Git Branching Tool](https://js.org)
