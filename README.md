@@ -1,4 +1,4 @@
-### PROJECT TITLE: Beginner Git Commands
+### Git & GitHub Collaboration Guide
 #
 ## What  is this project?
 #- A quick guide containing essential Git commands for version control
